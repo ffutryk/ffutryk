@@ -1,7 +1,7 @@
-<a href="https://x.com/yeon_bom/status/2084145387355726104" target="_blank" rel="noopener noreferrer">
+<a href="https://x.com/dopperu_ben2/status/2075228658235847164?s=20" target="_blank" rel="noopener noreferrer">
   <picture>
     <source media="(min-width: 900px)" width="25%" srcset="https://assets.ffutryk.com/images/profile_card.jpg">
-    <img align="right" src="https://assets.ffutryk.com/images/pixel.png" alt="Artwork made by @yeon_bom on X">
+    <img align="right" src="https://assets.ffutryk.com/images/pixel.png" alt="Artwork made by @dopperu_ben2 on X">
   </picture>
 </a>
 
