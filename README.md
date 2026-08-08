@@ -1,4 +1,9 @@
-<img align="right" src="https://pbs.twimg.com/media/HOxfLgibwAAiOuj?format=jpg&name=large" width="25%"/>
+<a href="https://x.com/yeon_bom/status/2084145387355726104" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(min-width: 900px)" width="25%" srcset="https://assets.ffutryk.com/images/profile_card.jpg">
+    <img align="right" src="https://assets.ffutryk.com/images/pixel.png" alt="Artwork made by @yeon_bom on X">
+  </picture>
+</a>
 
 <p><em>Backend Developer<br/>
   Technical Instructor<br/>
@@ -18,6 +23,11 @@
 }
 ```
 
-<br clear="right"/>
-
-<p align="right">Art made by <a href="https://x.com/yeon_bom" target="_blank" rel="noopener noreferrer">@yeon_bom</a></p>
+<div align="center">
+  <a href="https://x.com/yeon_bom/status/2084145387355726104" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(max-width: 900px)" width="50%" srcset="https://assets.ffutryk.com/images/profile_card.jpg">
+      <img src="https://assets.ffutryk.com/images/pixel.png" alt="Artwork made by @yeon_bom on X">
+    </picture>
+  </a>
+</div>
