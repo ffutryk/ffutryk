@@ -1,16 +1,29 @@
-## Hi there 👋
+<table>
+  <tr>
+  <td valign="middle">
+    <p><em>Backend Developer<br/>
+      Technical Instructor<br/>
+      B.Sc. in Computer Science @ <a href="https://cpi.blog.unq.edu.ar/carreras/li/" target="_blank" rel="noopener noreferrer">Universidad Nacional de Quilmes</a></em></p>
 
-<!--
-**ffutryk/ffutryk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Portfolio](https://img.shields.io/badge/portfolio-ffutryk.com-blue?style=flat-square)](https://ffutryk.com)
+[![ffutryk](https://img.shields.io/github/followers/ffutryk?label=follow&style=social)](https://github.com/ffutryk)
 
-Here are some ideas to get you started:
+```elixir
+%Myself{
+  stack: [:typescript, :python, :java, :elixir, :go],
+  frameworks: [:express, :spring, :phoenix],
+  databases: [:postgresql, :neo4j, :mongodb],
+  currently: :job_hunting,
+  off_duty: [:videogames, :kronii, :arknights, :dnd],
+  status: :alive
+}
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  </td>
+  <td valign="middle" align="center" width="230">
+    <img align="right" src="https://pbs.twimg.com/media/HOxfLgibwAAiOuj?format=jpg&name=large" width="100%"/>
+    <br/>
+    <span>Art made by <a href="https://x.com/yeon_bom" target="_blank" rel="noopener noreferrer">@yeon_bom</a></span>
+  </td>
+  </tr>
+  </table>
