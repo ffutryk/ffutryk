@@ -22,12 +22,3 @@
   status: :alive
 }
 ```
-
-<div align="center">
-  <a href="https://x.com/yeon_bom/status/2084145387355726104" target="_blank" rel="noopener noreferrer">
-    <picture>
-      <source media="(max-width: 900px)" width="50%" srcset="https://assets.ffutryk.com/images/profile_card.jpg">
-      <img src="https://assets.ffutryk.com/images/pixel.png" alt="Artwork made by @yeon_bom on X">
-    </picture>
-  </a>
-</div>
