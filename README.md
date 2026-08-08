@@ -1,4 +1,4 @@
-<img align="right" src="https://pbs.twimg.com/media/HOxfLgibwAAiOuj?format=jpg&name=large" width="300px"/>
+<img align="right" src="https://pbs.twimg.com/media/HOxfLgibwAAiOuj?format=jpg&name=large" width="25%"/>
 
 <p><em>Backend Developer<br/>
   Technical Instructor<br/>
